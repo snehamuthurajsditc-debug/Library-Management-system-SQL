@@ -19,9 +19,9 @@ This project demonstrates the implementation of a Library Management System usin
 **.Database Creation:** Created a database named library_management.db
 **.Table Creation:** Created tables for branches, employees, members, books, issued status, and return status. Each table includes relevant columns and relationships.
 
-**2) CRUD Operations**
+# 2) CRUD Operations
 
-**.Create:**Inserted sample records into the books table.
+**.Create:** Inserted sample records into the books table.
 
 **.Read:** Retrieved and displayed data from various tables.
 
@@ -29,7 +29,7 @@ This project demonstrates the implementation of a Library Management System usin
 
 **.Delete:** Removed records from the members table as needed.
 
-**Basic Tasks**
+# Basic Tasks
 
 **Task 1**- CREATE A NEW BOOK RECORD
 
@@ -44,11 +44,11 @@ Objective: SELECT ALL BOOKS ISSUED BY THE EMPLOYEE WITH EMP_ID='E101'
 **Task 5** - LIST MEMBERS WHO HAVE ISSUED MORE THAN ONE BOOKS
 Objective: USE GROUP BY TO FIND MEMBERS WHO HAVE ISSUED MORE THAN ONE BOOK
 
-**3. CTAS (Create Table As Select)**
+# 3. CTAS (Create Table As Select)
 
 **Task 6** CREATE SUMMARY TABLES: USED CTAS TO GENERATE NEW TABLES BASED ON QUERY RESULTS-EACH BOOK & TOTAL_ISSUED_COUNT
 
-**4. Data Analysis & Findings**
+# 4. Data Analysis & Findings
 
 **Task 7** RETRIEVE ALL BOOKS IN A SPECIFIC CATEGORY
 
@@ -63,9 +63,10 @@ Objective: USE GROUP BY TO FIND MEMBERS WHO HAVE ISSUED MORE THAN ONE BOOK
 **Task 12** RETRIEVE THE LIST OF BOOKS NOT YET RETURNED 
 
 # Reports
-Database Schema:** Detailed table structures and relationships.
+**Database Schema:** Detailed table structures and relationships.
 
 **Data Analysis:** Insights into book categories, employee salaries, member registration trends, and issued books.
+
 **Summary Reports:** Aggregated data on high-demand books and employee performance.
 
 # Conclusion
