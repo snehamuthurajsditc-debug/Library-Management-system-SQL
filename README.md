@@ -14,3 +14,4 @@ This project demonstrates the implementation of a Library Management System usin
 # Project Structure 
 **1) Database Setup**
 
+![image alt](https://github.com/snehamuthurajsditc-debug/Library-Management-system-SQL/blob/29e44711872355fd80016db02bda1138bfafb3fb/erd.png)
