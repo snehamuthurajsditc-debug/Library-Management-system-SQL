@@ -20,6 +20,7 @@ This project demonstrates the implementation of a Library Management System usin
 ![image alt](https://github.com/snehamuthurajsditc-debug/Library-Management-system-SQL/blob/29e44711872355fd80016db02bda1138bfafb3fb/erd.png)
 
 **.Database Creation:** Created a database named library_management.db
+
 **.Table Creation:** Created tables for branches, employees, members, books, issued status, and return status. Each table includes relevant columns and relationships.
 
 # 2) CRUD Operations
